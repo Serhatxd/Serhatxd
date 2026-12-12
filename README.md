@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/githubbanner.png" width="100%" alt="Serhat. Electrical-electronics student. A pixel-art computer sprouting a fern, surrounded by circuit traces.">
+</p>
+
 ### hey, i'm serhat
 
 electrical-electronics student from türkiye.
